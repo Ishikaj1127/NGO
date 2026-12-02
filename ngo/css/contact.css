@@ -1,0 +1,447 @@
+@import url("animations.css");
+
+/* contact page */
+.contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(rgba(31, 25, 21, 0.48), rgba(31, 25, 21, 0.58)),
+    url("../static/1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-hero h1 {
+  color: white;
+  font-size: 120px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  font-family: var(--font-main);
+  letter-spacing: 5px;
+}
+/* ================= CONTACT INFORMATION ================= */
+
+.contact-info-section {
+  padding: 75px 0 80px;
+}
+
+.info-card {
+  text-align: center;
+  padding: 20px 30px;
+}
+
+.info-icon {
+  width: 60px;
+  height: 60px;
+  border: 1px solid rgba(190, 135, 81, 0.6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 24px;
+  color: var(--accent);
+  font-size: 25px;
+}
+
+.info-card h3 {
+  margin-bottom: 16px;
+}
+
+.info-card p {
+  font-size: 20px;
+}
+
+.info-card a {
+  color: var(--primary-dark);
+  text-decoration: none;
+}
+
+.info-card a:hover {
+  color: var(--primary);
+}
+.light-card h3,
+p {
+  text-decoration: none;
+  color: black;
+  margin-bottom: 10px;
+}
+/* ================= FORM SECTION ================= */
+
+.contact-form-section {
+  background: #fbf9f5;
+  padding: 110px 0 120px;
+  overflow: hidden;
+}
+.form-heading {
+  margin-bottom: 38px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  letter-spacing: 2px;
+}
+
+.form-heading h2,
+.connect-heading {
+  font-size: 46px;
+  margin-bottom: 18px;
+}
+
+.form-heading > p:last-child {
+  line-height: 1.8;
+}
+
+/* ================= FORM STEPPER ================= */
+
+.form-steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 38px;
+}
+
+.form-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d8cec4;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.form-step.active {
+  font-weight: 600;
+}
+
+.form-step.active .step-number {
+  color: white;
+  background: var(--accent);
+  border-color: var(--primary);
+}
+
+.step-line {
+  flex: 1;
+  min-width: 15px;
+  height: 1px;
+  background: #ded5cb;
+}
+
+/* ================= FORM FIELDS ================= */
+
+.contact-form .form-label {
+  color: var(--primary-dark);
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  max-height: 50px;
+  border: 1px solid #e8e0d7;
+  border-radius: 0;
+  font-family: "DM Sans", sans-serif;
+  padding: 14px 16px;
+  box-shadow: none;
+}
+
+.contact-form textarea.form-control {
+  min-height: 145px;
+  resize: vertical;
+}
+
+.contact-form .form-control::placeholder {
+  color: #aaa198;
+  opacity: 1;
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(229, 139, 67, 0.12);
+}
+
+.temple-btn {
+  padding: 16px 30px;
+  border: 0;
+  border-radius: 0;
+  background: var(--primary);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.temple-btn:hover {
+  color: white;
+  background: var(--primary-dark);
+}
+
+/* ================= TEAM SECTION ================= */
+
+.team-row .col-lg-4 > div {
+  height: 100%;
+}
+
+.team-card {
+  padding: 50px 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.team-card-orange {
+  background: var(--primary);
+  color: #fff;
+}
+
+.team-card-beige {
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+.team-image-wrap {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 200px 200px 0 0;
+  margin-bottom: 30px;
+}
+
+.team-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image {
+  transform: scale(1.04);
+}
+.team-card h3 {
+  font-size: 29px;
+  margin-bottom: 18px;
+  line-height: 1.25;
+  color: white;
+}
+
+.team-card-orange h3 {
+  color: white;
+}
+
+.team-description {
+  color: white;
+}
+
+.team-card-orange .team-description {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.team-btn-dark,
+.team-btn-orange {
+  padding: 14px 22px !important;
+  border-radius: 0 !important;
+  font-size: 13px !important;
+  letter-spacing: 1px !important;
+  transition: all 0.3s ease !important;
+}
+
+.team-btn-dark {
+  color: white !important;
+  background: var(--text-main) !important;
+}
+
+.team-btn-dark:hover {
+  color: white !important;
+  background: #17110e !important;
+}
+
+/* ================= CENTER TEAM IMAGE ================= */
+
+.team-center-image {
+  position: relative;
+  height: 100%;
+  min-height: 640px;
+  overflow: hidden;
+  background: var(--temple-brown);
+}
+
+.center-buddha-image {
+  width: 100%;
+  height: 100%;
+  min-height: 640px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.78);
+}
+
+.center-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(24, 17, 13, 0.72),
+    rgba(24, 17, 13, 0.05) 70%
+  );
+}
+
+.center-image-text {
+  position: absolute;
+  left: 35px;
+  right: 25px;
+  bottom: 55px;
+  color: white;
+}
+
+.center-image-text p {
+  color: #f3c18c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.center-image-text h2 {
+  color: white;
+  font-size: clamp(34px, 3vw, 48px);
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* ================= CONNECT SECTION ================= */
+
+.connect-section {
+  background: #f8f5ef;
+  padding: 110px 0;
+}
+
+.connect-heading {
+  margin-bottom: 22px;
+}
+
+.connect-description {
+  max-width: 480px;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+/* ================= ACCORDION ================= */
+
+.temple-accordion {
+  border-top: 1px solid #e3d9ce;
+  margin-bottom: 30px;
+}
+
+.temple-accordion .accordion-item {
+  border: 0;
+  border-bottom: 1px solid #e3d9ce;
+  border-radius: 0;
+  background: transparent;
+}
+
+.temple-accordion .accordion-button {
+  display: flex;
+  gap: 18px;
+  padding: 22px 4px;
+  color: var(--temple-heading);
+  background: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.temple-accordion .accordion-button:not(.collapsed) {
+  color: var(--temple-orange-dark);
+  background: transparent;
+}
+
+.temple-accordion .accordion-button::after {
+  width: 13px;
+  height: 13px;
+  background-size: 13px;
+}
+
+.temple-accordion .accordion-button span {
+  color: var(--temple-orange-dark);
+  font-size: 11px;
+}
+
+.temple-accordion .accordion-body {
+  padding: 0 30px 22px 40px;
+  color: var(--temple-text);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* ================= VIEW PRICES BUTTON ================= */
+
+.price-btn {
+  margin-bottom: 38px;
+}
+
+/* ================= STATISTICS ================= */
+
+.stats-row {
+  margin-top: 10px;
+}
+
+.stat-card {
+  height: 100%;
+  min-height: 165px;
+  background: var(--temple-brown);
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-card h3 {
+  font-size: 43px;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.stat-card h3 span {
+  color: var(--temple-orange);
+  font-family: "DM Sans", sans-serif;
+  font-size: 21px;
+  margin-left: 3px;
+}
+
+.stat-card p {
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ================= MAP ================= */
+
+.map-container {
+  height: 100%;
+  min-height: 600px;
+  background: #e5dfd6;
+  overflow: hidden;
+  filter: grayscale(100%);
+}
+
+.map-container iframe {
+  display: block;
+  min-height: 600px;
+}

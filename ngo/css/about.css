@@ -1,0 +1,561 @@
+@import url("animations.css");
+
+.contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(rgba(31, 25, 21, 0.48), rgba(31, 25, 21, 0.58)),
+    url("../static/1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-hero h1 {
+  color: white;
+  font-size: 120px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  font-family: var(--font-main);
+  letter-spacing: 5px;
+}
+/* ================= ABOUT SECTION ================= */
+.about-section {
+  padding: 100px 0;
+}
+.about-content {
+  justify-content: space-between;
+  padding-right: 80px !important;
+}
+.about-content h2 {
+  font-size: 40px;
+  color: var(--primary-dark);
+}
+.about-content p {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: var(--text-main);
+}
+.about-progress-block {
+  width: 100%;
+  margin: 20px 0 10px;
+}
+.progress-label {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: var(--text-main);
+  font-weight: 500;
+  margin: 0;
+}
+.progress-percent {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  font-family: var(--font-heading, "Outfit", sans-serif);
+}
+.line {
+  height: 10px;
+  width: 100%;
+  background-color: #e2ddd7;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.line .progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  border-radius: 999px;
+  position: relative;
+  transition: width 1.8s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 0 12px rgba(11, 110, 103, 0.4);
+}
+.line .progress-fill::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: progressGleam 2.2s infinite linear;
+}
+.info-box {
+  padding-top: 20px;
+}
+.info-box button {
+  background-color: var(--primary);
+  color: white;
+  font-size: 16px;
+  padding: 15px 40px;
+  border: none;
+  font-family: var(--font-body);
+}
+.info-box button:hover {
+  background-color: var(--text-main);
+}
+.about-section .col-6 img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 220px 0 0 220px;
+}
+/* ================= TEAM SECTION ================= */
+.team-row .col-lg-4 > div {
+  height: 100%;
+}
+
+.team-card {
+  padding: 50px 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.team-card-orange {
+  background: var(--primary);
+  color: #fff;
+}
+
+.team-dark {
+  background: var(--primary-dark);
+  color: var(--text-light);
+}
+
+.team-image-wrap {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 200px 200px 0 0;
+  margin-bottom: 30px;
+}
+
+.team-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image {
+  transform: scale(1.04);
+}
+.team-card h3 {
+  color: white;
+}
+
+.team-card-orange h3 {
+  color: white;
+}
+
+.team-description {
+  font-size: 12px;
+  line-height: 1.9;
+  margin-bottom: 26px;
+  color: white;
+}
+
+.team-card-orange .team-description {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.team-btn-dark,
+.team-btn-orange {
+  padding: 14px 22px !important;
+  border-radius: 0 !important;
+  font-size: 13px !important;
+  letter-spacing: 1px !important;
+}
+
+.team-btn-dark {
+  color: white !important;
+  background: var(--text-main) !important;
+}
+
+.team-btn-dark:hover {
+  color: white !important;
+  background: #17110e !important;
+}
+/* ================= CENTER TEAM IMAGE ================= */
+
+.team-center-image {
+  position: relative;
+  height: 100%;
+  min-height: 640px;
+  overflow: hidden;
+}
+
+.center-buddha-image {
+  width: 100%;
+  height: 100%;
+  min-height: 640px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.78);
+}
+
+.center-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(24, 17, 13, 0.72),
+    rgba(24, 17, 13, 0.05) 70%
+  );
+}
+
+.center-image-text {
+  position: absolute;
+  left: 35px;
+  right: 25px;
+  bottom: 55px;
+  color: white;
+}
+
+.center-image-text p {
+  color: #f3c18c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.center-image-text h2 {
+  color: white;
+  font-size: clamp(34px, 3vw, 48px);
+  line-height: 1.2;
+  margin: 0;
+}
+/* ================= PEACE SECTION ================= */
+.peace-section {
+  position: relative;
+  padding: 65px 24px 90px;
+  background: var(--page-bg);
+  overflow: hidden;
+}
+
+.peace-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-heading {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin: 0 auto 42px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--heading-color);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+  color: var(--heading-color);
+  font-size: clamp(32px, 3.3vw, 48px);
+  line-height: 1.25;
+  margin: 0 0 18px;
+}
+
+.section-description {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #84776f;
+}
+.gallery-grid {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gallery-item {
+  position: relative;
+  height: 400px;
+  width: 400px;
+  background: #ece4dd;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 25px;
+  transition: transform 0.45s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-featured img {
+  object-fit: cover;
+}
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  background: hsla(213, 9%, 45%, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-featured:hover .gallery-overlay {
+  opacity: 1;
+}
+/* ================= ABOUT WISDOM ================= */
+.about-wisdom-left {
+  background-color: var(--primary-light);
+  padding: 0 !important;
+}
+.about-wisdom-left .intro {
+  padding: 80px;
+}
+.about-wisdom-left .intro h2 {
+  font-size: 40px;
+  padding: 20px 0;
+  letter-spacing: 0.6px;
+  margin: 0;
+}
+.about-wisdom-left .intro h5,
+p {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  font-family: var(--font-body);
+}
+.about-wisdom-left .intro a {
+  width: 170px;
+  background-color: var(--primary-dark);
+  color: white;
+  font-size: 16px;
+  font-family: var(--font-body);
+  padding: 15px 40px;
+  border-radius: 0;
+}
+.about-wisdom-dark-panel {
+  background-color: #492b20;
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+.about-wisdom-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  object-fit: cover;
+  object-position: center;
+}
+.about-wisdom-text {
+  padding: 80px;
+}
+.about-wisdom-text-panel p {
+  font-size: 16px;
+  font-family: var(--font-body);
+}
+.about-wisdom-text-panel h5 {
+  font-size: 16px;
+}
+.about-wisdom-right {
+  height: 973px;
+  padding: 0;
+}
+.wisdom-video {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 660px;
+  overflow: hidden;
+  background: #c7b5a8;
+}
+
+.wisdom-video > img {
+  width: 100%;
+  height: 100%;
+  min-height: 660px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.wisdom-video:hover > img {
+  transform: scale(1.025);
+}
+
+.video-shade {
+  position: absolute;
+  inset: 0;
+  background: rgba(39, 22, 15, 0.05);
+  pointer-events: none;
+}
+
+/* Circular play button */
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: var(--text-main);
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.play-button i {
+  font-size: 22px;
+  margin-left: 4px;
+}
+
+.play-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: #f4e8dd;
+}
+
+.video-caption {
+  position: absolute;
+  left: 25px;
+  right: 25px;
+  bottom: 25px;
+  color: white;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.wisdom-video:hover .video-caption {
+  opacity: 1;
+}
+/* ================= TEAM SECTION ================= */
+.team-section {
+  position: relative;
+  padding: 95px 24px 90px;
+  overflow: hidden;
+}
+
+.team-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+}
+
+.team-heading {
+  margin-bottom: 45px;
+}
+
+.team-heading .eyebrow {
+  margin-bottom: 13px;
+}
+
+.team-heading h2 {
+  font-size: clamp(32px, 3vw, 40px);
+  margin-bottom: 20px;
+}
+
+.team-heading h2 span {
+  display: inline-block;
+  padding: 0 5px;
+  color: white;
+  background: var(--text-main);
+}
+
+.team-heading .section-description {
+  max-width: 660px;
+}
+/* Team cards grid */
+
+.team-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.monk-card {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  background: #e8ddd2;
+}
+
+.monk-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  /* transition: transform 0.6s ease; */
+}
+
+/* .monk-card:hover .monk-image {
+  transform: scale(1.045);
+} */
+
+/* Dark fade at the bottom of each photo */
+
+/* .monk-card-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 15, 12, 0) 48%,
+    rgba(20, 15, 12, 0.12) 65%,
+    rgba(20, 15, 12, 0.7) 100%
+  );
+} */
+.monk-name {
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 27px;
+  color: white;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+/* =====================================================
+   BOTTOM DARK STRIP
+===================================================== */
+
+.bottom-strip {
+  height: 110px;
+  width: 100%;
+  background: var(--text-main);
+}

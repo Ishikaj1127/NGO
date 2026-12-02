@@ -1,0 +1,725 @@
+@import url("animations.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(rgba(31, 25, 21, 0.48), rgba(31, 25, 21, 0.58)),
+    url("../static/1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-hero h1 {
+  color: white;
+  font-size: 120px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  font-family: var(--font-main);
+  letter-spacing: 5px;
+}
+/* ------------------------------
+   COMMON ELEMENTS
+------------------------------ */
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+}
+.eyebrow {
+  display: block;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  color: #78685f;
+  margin-bottom: 18px;
+}
+
+.orange-button {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 13px 32px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+  text-decoration: none;
+  border: none;
+}
+
+.orange-button:hover {
+  background: var(--primary-dark);
+}
+.brown-button {
+  display: inline-block;
+  background: var(--text-main);
+  color: white;
+  padding: 13px 32px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+  text-decoration: none;
+  border: none;
+}
+
+.brown-button:hover {
+  background: #17110e;
+}
+/* ------------------------------
+   SECTION 1: SUPPORT PLANS
+------------------------------ */
+
+.support-section {
+  width: 100%;
+  padding: 85px 6% 80px;
+  position: relative;
+  /* background: var(--background); */
+  overflow: hidden;
+}
+
+/* .support-section::before {
+  content: "✿";
+  position: absolute;
+  font-size: 600px;
+  color: rgba(85, 57, 44, 0.045);
+  left: 50%;
+  top: 40px;
+  transform: translateX(-50%);
+  pointer-events: none;
+} */
+
+.section-heading {
+  max-width: 650px;
+  text-align: center;
+  margin: 0 auto 55px;
+  position: relative;
+  z-index: 1;
+}
+
+.section-heading h1 {
+  font-size: clamp(36px, 3.5vw, 52px);
+  margin-bottom: 16px;
+}
+
+.section-heading p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.plans-container {
+  width: 100%;
+  max-width: 1350px;
+  /* was a fixed 554px: now grows with content so the Donate buttons fit */
+  height: auto;
+  padding: 20px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  gap: 95px;
+}
+
+.plan-card {
+  min-height: 475px;
+  width: 400px;
+  background: var(--primary-light);
+  text-align: center;
+  padding: 65px 25px 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.plan-card h2 {
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+.plan-price span {
+  position: relative;
+  top: -6px;
+}
+.plan-price {
+  font-family: "Playfair Display", serif;
+  font-size: 54px;
+  margin-bottom: 25px;
+}
+
+.plan-card ul {
+  list-style: none;
+  text-align: left;
+  width: fit-content;
+  margin: 0 auto 35px;
+}
+
+.plan-card li {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 14px 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.plan-card li span {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.plan-card li.unavailable span {
+  color: #6d4031;
+}
+
+.plan-note {
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-top: auto;
+}
+
+.featured-plan {
+  min-height: 510px;
+  color: white;
+  background: var(--primary);
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.featured-plan li,
+.featured-plan li span {
+  color: white;
+}
+
+.featured-plan .plan-note {
+  color: white;
+}
+
+/* ------------------------------
+   DONATE BUTTONS
+------------------------------ */
+
+/* Reuses .orange-button; only resets native <button> styling. */
+.donate-btn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 22px;
+}
+
+/* Featured card is already var(--primary), so invert the button there. */
+.featured-plan .donate-btn {
+  background: #fff;
+  color: var(--primary-dark, var(--primary));
+}
+
+.featured-plan .donate-btn:hover {
+  background: var(--primary-light);
+}
+
+.custom-donation {
+  text-align: center;
+  margin-top: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.custom-donation p {
+  margin-bottom: 4px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ------------------------------
+   SECTION 2: QUALITY OFFERS
+------------------------------ */
+
+.offers-section {
+  width: 100%;
+  padding: 0 1.1%;
+  /* background: var(--primary); */
+}
+
+.offers-top {
+  display: grid;
+  grid-template-columns: 1.55fr 0.72fr 0.78fr;
+  gap: 3.5%;
+  align-items: stretch;
+  min-height: 370px;
+}
+
+.offers-intro {
+  background: var(--primary-light);
+  padding: 65px 9%;
+  display: flex;
+  align-items: center;
+}
+
+.offers-intro h2 {
+  font-size: clamp(36px, 3.2vw, 50px);
+  margin-bottom: 18px;
+}
+
+.offers-intro p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.offers-arch {
+  height: 370px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offers-arch img {
+  height: 80%;
+  border-radius: 180px 180px 0 0;
+}
+
+.offers-tall-image {
+  height: 370px;
+  overflow: hidden;
+}
+
+.offers-tall-image img {
+  height: 100%;
+}
+
+/* Mosaic images */
+
+.offers-mosaic {
+  width: 100%;
+  height: 390px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.25fr 1.25fr;
+  overflow: hidden;
+}
+
+.mosaic-image,
+.mosaic-center {
+  height: 390px;
+  overflow: hidden;
+}
+
+.mosaic-image img {
+  transition: transform 0.5s ease;
+}
+
+.mosaic-image:hover img {
+  transform: scale(1.05);
+}
+
+.mosaic-center {
+  background: var(--primary-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+}
+
+.mosaic-center img {
+  width: 90%;
+  height: 90%;
+  border-radius: 180px 180px 0 0;
+}
+
+/* ------------------------------
+   SECTION 3: INITIATIVES
+------------------------------ */
+
+.initiatives-section {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 110px 6%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+}
+
+.initiatives-left {
+  position: relative;
+  padding: 20px 0;
+}
+
+/* .initiatives-left::before {
+  content: "✿";
+  position: absolute;
+  font-size: 500px;
+  color: rgba(85, 57, 44, 0.045);
+  left: -130px;
+  top: 30px;
+  z-index: -1;
+  pointer-events: none;
+} */
+
+.initiatives-left h2 {
+  font-size: clamp(36px, 3.2vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.initiatives-left p {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.75;
+  margin-bottom: 22px;
+}
+
+.initiatives-left .orange-button {
+  margin-top: 5px;
+}
+
+/* Initiative list */
+
+.initiative-list {
+  width: 100%;
+}
+
+.initiative-items {
+  min-height: 135px;
+  padding: 25px 0;
+  border-top: 1px solid var(--primary);
+  display: grid;
+  grid-template-columns: 78px 1fr auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.initiative-items:last-child {
+  border-bottom: 1px solid var(--primary);
+}
+
+.initiative-items img {
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+}
+
+.initiative-info h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.initiative-info p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.d-init {
+  position: relative;
+  text-align: center;
+  top: -9px;
+}
+.initiative-tag {
+  background: var(--primary);
+  padding: 4px 12px;
+  font-size: 12px;
+  text-align: center;
+  width: 61px;
+}
+.initiative-tag button {
+  background: transparent;
+  border: none;
+  color: white;
+  height: 30px;
+}
+.initiative-tag:hover {
+  background-color: var(--primary-dark);
+}
+/* ------------------------------
+   SECTION 4: IMPACT BANNER
+------------------------------ */
+
+.impact-section {
+  width: 98%;
+  min-height: 480px;
+  margin: 0 auto 20px;
+  background: url("../static/1.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.impact-content {
+  padding: 83px 10%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.85fr 0.85fr;
+  gap: 5%;
+  align-items: center;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 12, 5, 0.55),
+    rgba(20, 12, 5, 0.15)
+  );
+}
+
+.impact-intro {
+  color: white;
+}
+
+.impact-intro .eyebrow {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.impact-intro h2 {
+  font-size: clamp(34px, 3vw, 46px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.impact-intro p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 25px;
+}
+
+.impact-stat {
+  min-height: 225px;
+  padding: 35px 25px;
+  background: #ccdbda;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-number {
+  font-family: "Playfair Display", serif;
+  font-size: 58px;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.impact-stat h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.impact-stat p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* ------------------------------
+   DONATION MODAL
+   (square corners to match the rest of the site)
+------------------------------ */
+
+body.donate-open {
+  overflow: hidden;
+}
+
+.donate-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(31, 25, 21, 0.6);
+}
+
+.donate-modal[hidden] {
+  display: none;
+}
+
+.donate-modal__box {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 36px 30px 22px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.donate-modal__box h3 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.donate-modal__purpose {
+  margin-bottom: 20px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.donate-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  border: 0;
+  background: none;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.donate-modal form label {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: var(--text-main);
+}
+
+.donate-modal form label small {
+  color: var(--text-muted);
+}
+
+.donate-modal form input {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 11px 12px;
+  border: 1px solid #cfc8c2;
+  font: inherit;
+  font-size: 14px;
+  background: #fff;
+}
+
+.donate-modal form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.donate-modal__msg {
+  min-height: 1.3em;
+  margin: 2px 0 12px;
+  font-size: 13px;
+}
+
+.donate-modal__msg.is-error {
+  color: #b03a2e;
+}
+
+.donate-modal__msg.is-info {
+  color: #2c7a4b;
+}
+
+.donate-submit {
+  width: 100%;
+  margin-top: 0;
+  text-align: center;
+}
+
+.donate-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.donate-modal__secure {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ------------------------------
+   POPUP POLISH (theme fonts + open animation)
+------------------------------ */
+
+.donate-modal {
+  background: rgba(5, 40, 36, 0.6);
+}
+
+.donate-modal:not([hidden]) {
+  animation: donateFade 0.25s ease both;
+}
+
+.donate-modal:not([hidden]) .donate-modal__box {
+  animation: donateRise 0.3s ease both;
+}
+
+.donate-modal__box {
+  font-family: var(--font-body);
+  border-top: 5px solid var(--primary);
+}
+
+.donate-modal__box h3 {
+  font-family: var(--font-heading);
+  color: var(--text-main);
+}
+
+.donate-modal form input {
+  font-family: var(--font-body);
+}
+
+.donate-modal form input:focus {
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.donate-modal__msg.is-info {
+  color: var(--primary-dark);
+}
+
+@keyframes donateFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes donateRise {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.donate-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(5, 40, 36, 0.6);
+}
+
+.donate-modal[hidden] {
+  display: none;
+}
+
+.donate-modal__box {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #fff;
+}

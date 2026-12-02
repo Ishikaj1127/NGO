@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(rgba(31, 25, 21, 0.48), rgba(31, 25, 21, 0.58)),
+    url("../static/1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-hero h1 {
+  color: white;
+  font-size: 120px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  letter-spacing: 5px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+.page-container {
+  width: calc(100% - 48px);
+  max-width: 1296px;
+  margin: 0 auto;
+  padding-top: 52px;
+  padding-bottom: 80px;
+  display: grid;
+  grid-template-columns: minmax(0, 2.32fr) minmax(0, 1fr);
+  gap: 38px;
+  align-items: start;
+}
+
+/* ==========================================
+   LEFT POSTS COLUMN
+========================================== */
+
+.posts-column {
+  min-width: 0;
+  gap: 55px;
+}
+
+.post-card {
+  width: 100%;
+}
+
+.post-image-link {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.post-image-link:hover .post-image {
+  transform: scale(1.015);
+}
+
+/* ==========================================
+   POST TEXT
+========================================== */
+
+.post-content {
+  padding: 15px 15px 0;
+  text-align: center;
+}
+
+.post-content h2 {
+  font-family: var(--font-main);
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+.post-content h2 a {
+  transition: color 0.25s ease;
+  color: var(--text-main);
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.post-content p {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 1px;
+}
+
+.read-more {
+  display: inline-block;
+  color: var(--primary-dark);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  transition: color 0.25s ease;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+  min-width: 0;
+  width: 100%;
+  position: sticky;
+  top: 50px;
+  align-self: start;
+}
+
+/* ==========================================
+   SEARCH FORM
+========================================== */
+
+.search-form {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  margin-bottom: 27px;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 16px;
+  border: 1px solid var(--primary);
+  border-right: none;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 18px;
+}
+
+.search-form input::placeholder {
+  color: #aaa49e;
+}
+
+.search-form input:focus {
+  border-color: var(--accent);
+}
+
+.search-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 17px;
+  min-width: 40px;
+  border: none;
+  border-radius: 0;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.search-form button:hover {
+  background: var(--primary-dark);
+}
+
+/* ==========================================
+   LATEST POSTS HEADING
+========================================== */
+
+.sidebar-heading {
+  margin: 0 0 19px;
+  font-family: var(--font-main);
+  color: var(--text-main);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* ==========================================
+   LATEST POST ITEMS
+========================================== */
+
+.latest-posts {
+  margin-bottom: 32px;
+}
+
+.latest-post {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 15px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.latest-post-image {
+  display: block;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+}
+
+.latest-post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.latest-post-image:hover img {
+  transform: scale(1.06);
+}
+
+.latest-post-content {
+  min-width: 0;
+}
+
+.latest-post-content h3 {
+  font-family: var(--font-main);
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0;
+  padding: 5px 0;
+  letter-spacing: 0.5px;
+}
+
+.latest-post-content h3 a {
+  transition: color 0.25s ease;
+  text-decoration: none;
+  color: var(--primary);
+}
+
+.latest-post-content p {
+  margin: 0;
+  color: #77716b;
+  font-size: 13px;
+  font-family: var(--font-body);
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   POWER OF PRESENCE PROMOTIONAL CARD
+========================================== */
+
+.promo-card {
+  position: relative;
+  display: flex;
+  align-items: end;
+  width: 100%;
+  min-height: 320px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #6a4d34;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.promo-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.promo-card:hover .promo-image {
+  transform: scale(1.04);
+}
+
+.promo-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(38, 24, 15, 0.53);
+}
+
+.promo-content {
+  width: 100%;
+  padding: 45px 15px;
+  font-family: var(--font-body);
+}
+
+.promo-content h2 {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 16px;
+  /* font-weight: 500; */
+  line-height: 1.5;
+}
+
+.promo-content p {
+  max-width: 285px;
+  margin: 0 auto;
+  color: #fff;
+  font-size: 16px;
+  /* font-weight: 500; */
+  line-height: 1.8;
+}

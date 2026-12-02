@@ -1,0 +1,352 @@
+@import url("animations.css");
+
+.contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(rgba(31, 25, 21, 0.48), rgba(31, 25, 21, 0.58)),
+    url("../static/1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-hero h1 {
+  color: white;
+  font-size: 120px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  font-family: var(--font-main);
+  letter-spacing: 5px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f1eb;
+  color: #422a20;
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+:root {
+  --cream: #f5f1eb;
+  --light: #eee6df;
+  --orange: #cf5c29;
+  --brown: #472a20;
+  --text: #422a20;
+}
+
+.section-container {
+  max-width: 1370px;
+  margin: auto;
+}
+
+.meditation-section {
+  padding: 65px 0 75px;
+  background: var(--cream);
+}
+
+.meditation-slider {
+  height: 585px;
+  position: relative;
+  overflow: hidden;
+}
+
+.meditation-slider > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-caption {
+  position: absolute;
+  bottom: 55px;
+  left: 20px;
+  right: 20px;
+  text-align: center;
+  color: white;
+  text-shadow: 0 2px 8px #000;
+}
+
+.slider-caption h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+}
+
+.slider-caption p {
+  font-size: 15px;
+  margin-top: 15px;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  padding: 15px;
+}
+
+.left-arrow {
+  left: 8px;
+}
+.right-arrow {
+  right: 8px;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.slider-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: white;
+}
+
+.meditation-content {
+  padding: 10px 20px;
+}
+
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  color: #725f55;
+}
+.meditation-content h1 {
+  color: var(--primary-dark);
+}
+.community-section h2 {
+  color: var(--brown);
+}
+.meditation-content h1,
+.community-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 3.2vw, 45px);
+  line-height: 1.2;
+  margin: 16px 0;
+}
+
+.meditation-content p,
+.community-section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #756d68;
+  margin-bottom: 18px;
+}
+
+.meditation-links {
+  margin: 15px 0 18px;
+}
+
+.meditation-links a {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  padding: 15px 0;
+  border-bottom: 1px solid #d7cec6;
+}
+
+.meditation-links i {
+  margin-right: 20px;
+  font-size: 15px;
+}
+
+.orange-btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 14px 38px;
+  margin-top: 0;
+  letter-spacing: 1px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.orange-btn:hover {
+  background: var(--primary-dark);
+  color: white;
+}
+
+/* FOUR PRACTICES */
+
+.practice-section {
+  padding: 65px 0 80px;
+  background: var(--cream);
+}
+
+.practice-item {
+  padding: 10px 8px;
+}
+
+.practice-item i {
+  font-size: 43px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.practice-item h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.practice-item p {
+  color: #746c66;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* FEATURED PROGRAMS */
+
+.program-grid-section {
+  padding: 20px 0 85px;
+  background: var(--cream);
+}
+
+.program-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 350px;
+  overflow: hidden;
+}
+
+.program-image {
+  height: 400px;
+  overflow: hidden;
+}
+
+.program-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.program-card:hover .program-image img {
+  transform: scale(1.04);
+}
+
+.program-info {
+  padding: 50px 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.orange-bg {
+  background: var(--primary-dark);
+}
+
+.brown-bg {
+  background: var(--brown);
+}
+
+.program-info i {
+  font-size: 37px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.program-info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.program-info p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  color: #fff;
+}
+
+/* COMMUNITY PROGRAMS */
+
+.community-section {
+  padding: 100px 0 110px;
+  background: var(--cream);
+}
+
+.community-section h2 {
+  max-width: 590px;
+  font-size: clamp(34px, 3.5vw, 45px);
+  margin-top: 22px;
+  margin-bottom: 22px;
+  color: var(--primary-dark);
+}
+
+.community-section p {
+  max-width: 570px;
+}
+
+.community-list {
+  width: 100%;
+}
+
+.community-row {
+  display: grid;
+  grid-template-columns: 85px 1fr 65px;
+  align-items: center;
+  gap: 15px;
+  min-height: 100px;
+  border-top: 1px solid #d7cec6;
+}
+
+.community-row:last-child {
+  border-bottom: 1px solid #d7cec6;
+}
+
+.community-row h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  margin: 0;
+}
+
+.status {
+  display: inline-block;
+  width: 76px;
+  text-align: center;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 5px 7px;
+}
+
+.soon,
+.past {
+  background: var(--primary);
+}
+
+.now {
+  background: var(--primary-dark);
+}
+
+.amount {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  text-align: right;
+}

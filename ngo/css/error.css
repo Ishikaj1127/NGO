@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.error-page {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  /* padding: 50px 20px; */
+}
+
+.error-container {
+  max-width: 650px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.eyebrow {
+  color: #482c21;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.error-container h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(120px, 22vw, 200px);
+  line-height: 1;
+  font-weight: 500;
+  color: var(--primary-dark);
+  letter-spacing: 5px;
+}
+
+.error-container h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.error-message {
+  max-width: 530px;
+  margin: auto;
+  color: #482c21;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.error-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 28px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border: 1px solid var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+.btn-secondary {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+}
+
+.btn-secondary:hover {
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+.error-divider {
+  width: 65px;
+  height: 1px;
+  background: #482c21;
+  margin: 45px auto 25px;
+}
+
+.bottom-message {
+  color: var(--primary);
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.bottom-message i {
+  color: var(--primary);
+  margin-right: 7px;
+}
